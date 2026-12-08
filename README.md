@@ -25,44 +25,30 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+PROCEDURE:
+1. First, open the sketching workspace and select the required plane to draw the mechanical component.
+2. Draw the base plate using the line and circle tools according to the given dimensions.
+3. <img width="248" height="416" alt="Screenshot 2026-10-23 222531" src="https://github.com/user-attachments/assets/ebee1eb2-89a5-4495-ab65-3644570497e8" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+4. Create two circular plates at the bottom and provide holes at their centres.
+5. Draw the two side connecting arms using the line tool and maintain the required dimensions.
+6. <img width="161" height="162" alt="Screenshot 2026-10-23 222953" src="https://github.com/user-attachments/assets/3abbf579-116d-4dfc-9a1b-ef859912a906" />
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+7. Draw the two long upper arms with the required shape and inclined position.
+8. Connect the upper arms to the lower connecting arms using circular joints.
+9. <img width="222" height="351" alt="Screenshot 2026-10-23 223355" src="https://github.com/user-attachments/assets/4f4da8d7-d337-4b3f-9dd5-95bcc211c69d" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
-
-## INPUT: 
-
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
-
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
-
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
-
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+10. Create the gear arrangement between the two circular plates to obtain proper movement.
+11. Add the required holes and supporting parts at the connecting joints.
+12. Complete the assembly by connecting all the components properly and draw the front, side and isometric views.
+Finally, check all dimensions, darken the visible outlines and erase the unwanted construction lines neatly.
+SKETCHES:
+<img width="841" height="442" alt="Screenshot 2026-12-08 115716" src="https://github.com/user-attachments/assets/b12cb485-045a-4692-a3e9-a13ce2884648" />
 
 ## OUTPUT:
+<img width="1012" height="717" alt="Screenshot 2026-12-08 120033" src="https://github.com/user-attachments/assets/4f1c8e4b-11f9-4100-b682-45c9dd415e97" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
